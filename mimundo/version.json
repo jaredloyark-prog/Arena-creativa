@@ -1,9 +1,9 @@
 {
- "codigo": 5,
- "version": "0.5",
- "tamano": 853536,
- "sha": "ff2f99af4a39787f7338f2e032076223a7951160a0c0b1841cbd417edbdc42ad",
+ "codigo": 6,
+ "version": "0.5.1",
+ "tamano": 854624,
+ "sha": "589ac38ad70f640368a8e7e2d7510250988db52ceedacb235cfd49ce8a38e9ac",
  "arranque": 1,
- "archivo": "contenido/mimundo_5.pck",
- "firma": "MGxKHFczinhn5OiETJRIexb749SGIlMRfvbhn5TjYoHGxFthUH8KwCe+RRQDGVrAGiB2kEFUrKXh6Z1TJvw4o2dTg2Q4aKjkfrkYuyhKQfLrSgCRhOAS6HSK6vmWdRZm9U2jKFplF8PnlW28JKn81398AIRwBXoFvfThlOr2ss/KvtWciHXMUj+4NifpBI/9tY5uZzi+MxIyfRa+GtcT902AICyqjF87VhTlZMNFCeLXicEOIMhQshFZmR996FyGTNssIOL33WToi3QrrbDwcrOuL3SKZG1UFwzLIy2oUPZ0XTnWAFtNkI4q9XzS90jtRmFrRgQqIoxRf8SmxlwB7A=="
+ "archivo": "contenido/mimundo_6.pck",
+ "firma": "hmctmAjjaJAYXqAzSNeKnxjV6k1BxZmWESZ0+pjf0nhiaPh65zQDo2jlyqOVArQUTc004TUYKZLZFbgqvpXoRCVX8VFXVfT2SfAANOVs0Dlo5UftiLHOTPdPoeWdzOkhk8TU351KgGAejeErzzoJ265wowg88Xo+sTrV3FpI266PpM45sZYIxvkx/h9pFL0ZF5BtJAdPUJ9i32sYuxpGW3Ivy4ivMj2qNboQ2hfL/TkOfLwRQCzJ2ISVN0reDinmPgYnGeY7MUiG+XmSaOdJKZNEGM6aXhFbUfYUO1ubDxjbuE65KAncQUvfEVackjP5Hv3hcNqkNMqEGFfNRl4pww=="
 }
