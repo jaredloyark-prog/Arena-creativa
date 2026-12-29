@@ -1,9 +1,9 @@
 {
- "codigo": 2,
- "version": "0.0.1.1",
- "tamano": 621408,
- "sha": "a24356406d063b5805d8b1235f0d2daf62380a2b6232dc40a107e7e1c796eb06",
+ "codigo": 3,
+ "version": "0.0.2",
+ "tamano": 651568,
+ "sha": "e4b3402ee3536e52be1c1b08ce24fde832d85d539c25dca7d896d01af9c4bfb5",
  "arranque": 1,
- "archivo": "contenido/creamundos_2.pck",
- "firma": "nYLxYOeGEGdS2/XqvgdOXkDe14qnzyhwuI9hWR8MABUq2V1csehM5hHs59KQdvl3lzb9dNcUgl6m91cv2EQT8f034qq5dSJOdOXgg6FN5iPEteNCbXw7mbnLFkv0rtmK+fSN6tuHjkgBjHNTS+SMB+iK8pg2gSGumnDdXYCLS0A9nMDHbIOMhBylfMULTb+u1F/TrVtk/mHMRg1jE2JgfhWek3RPFWqnY0SM2IWxZxSU+2pKZsaT+0G3DX2TsnRWGlH6/MCVMa6WjZ3h4rQmVxxaQ2ZRPb6ulAzw/PVEUzZ5qWEwUmm4BGmFLC5pJO6GO3JtlJw9/uATJ+vbLX4VZA=="
+ "archivo": "contenido/creamundos_3.pck",
+ "firma": "W1+cvlgfZTF8Z1i22eTKVhZz9xUz/fkqfAryWZTLSfqWwl1/48MwBkdmV7GEHZplnEeWcEfRdu6ia506TbmaDdimh8765IMOgUTlnM8biGG58UbiqH6goE5JH4csBmRarHCf0n9m2ZjMJ6ncKAZ7pqB9QqnuZ02aS+4iknAUzo5eCr+6Tqju/k7HI+Nc5n6ZtB4Dy43ooehkNtVrdMIeMsmF5jxGR4KSPp5nb7K9rPRbun2xFN80ucsJkLHBDSGMpdNWrIXEiYR2lKL7uAmKknl1w9XJidyb+xPliRIq71y953q8rehLHoOeSA/qJsOsm1j6rYm3dSJ/vp/fJf+f+A=="
 }
